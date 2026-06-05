@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Hipertensi</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h4 class="mb-4">Menu Peta</h4>
+
+      <!-- Layer Control -->
+      <div class="control-group">
+        <h5 class="cg-title">Layer Control</h5>
+
+        <div class="cg-item">
+          <span>Polygon Kecamatan</span>
+          <label class="switch">
+            <input type="checkbox" id="polygonLayer" checked />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="cg-item">
+          <span>Titik Hipertensi</span>
+          <label class="switch">
+            <input type="checkbox" id="hipertensiLayer" checked />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="cg-item">
+          <span>Pengelompokan (Choropleth)</span>
+          <label class="switch">
+            <input type="checkbox" id="choroplethLayer" />
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Filter Hipertensi -->
+      <div class="control-group">
+        <h5 class="cg-title">Filter Hipertensi</h5>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="hipFilter" value="all" checked />
+            Semua Data
+          </label>
+        </div>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="hipFilter" value="ya" />
+            Riwayat: Ya
+          </label>
+        </div>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="hipFilter" value="tidak" />
+            Riwayat: Tidak
+          </label>
+        </div>
+      </div>
+
+      <!-- Filter Wilayah -->
+      <div class="control-group">
+        <h5 class="cg-title">Filter Wilayah</h5>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="areaFilter" value="all" checked />
+            Semua Kecamatan
+          </label>
+        </div>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="areaFilter" value="terkena" />
+            Kecamatan Terkena
+          </label>
+        </div>
+        <div class="cg-item">
+          <label>
+            <input type="radio" name="areaFilter" value="tidak_terkena" />
+            Kecamatan Aman
+          </label>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Map -->
+    <div id="map" class="map-content"></div>
+  </div>
+
+  <!-- Popup -->
+  <div id="popup" class="ol-popup">
+    <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+    <div id="popup-content"></div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+
+</body>
+
+</html>

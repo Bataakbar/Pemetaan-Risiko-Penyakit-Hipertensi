@@ -1,0 +1,2579 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.418983,
+          0.57479800000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762252317895,
+        "Nama" : "Yurniati",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.418983,
+        "Titik Koordinat (N)" : 0.57479800000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46626999999999,
+          0.57089999999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762254092862,
+        "Nama" : "Ayu",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.46626999999999,
+        "Titik Koordinat (N)" : 0.57089999999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46648,
+          0.57077999999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762254514303,
+        "Nama" : "Yeni",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.46648,
+        "Titik Koordinat (N)" : 0.57077999999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41205600000001,
+          0.57037300000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762254528467,
+        "Nama" : "joni",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41205600000001,
+        "Titik Koordinat (N)" : 0.57037300000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41529800000001,
+          0.57180399999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762254641059,
+        "Nama" : "Arkane de ade",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41529800000001,
+        "Titik Koordinat (N)" : 0.57180399999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.43082,
+          0.56367
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762272426475,
+        "Nama" : "Giska",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.43082,
+        "Titik Koordinat (N)" : 0.56367,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42164,
+          0.56164999999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762278599415,
+        "Nama" : "Widya putri",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.42164,
+        "Titik Koordinat (N)" : 0.56164999999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.412102,
+          0.57036299999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762362738801,
+        "Nama" : "Hervyola Verin Febriani",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.412102,
+        "Titik Koordinat (N)" : 0.57036299999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41687,
+          0.57433999999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762378779827,
+        "Nama" : "Mifta Rahma Alisha",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41687,
+        "Titik Koordinat (N)" : 0.57433999999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41227000000001,
+          0.57030800000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762451186067,
+        "Nama" : "Mina",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41227000000001,
+        "Titik Koordinat (N)" : 0.57030800000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.4615,
+          0.53488999999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762451479038,
+        "Nama" : "Nasywa Aulia",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.4615,
+        "Titik Koordinat (N)" : 0.53488999999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46335999999999,
+          0.53539999999999999
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762452235275,
+        "Nama" : "vina rahmawati",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.46335999999999,
+        "Titik Koordinat (N)" : 0.53539999999999999,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.458389,
+          0.53899399999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762459089108,
+        "Nama" : "Any",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "tidak pernah",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.458389,
+        "Titik Koordinat (N)" : 0.53899399999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46151999999999,
+          0.51273999999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762461584577,
+        "Nama" : "Evie",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.46151999999999,
+        "Titik Koordinat (N)" : 0.51273999999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46516,
+          0.53059999999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762499062096,
+        "Nama" : "Jessica C.",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.46516,
+        "Titik Koordinat (N)" : 0.53059999999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.4212,
+          0.57406999999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762511217571,
+        "Nama" : "Gusriani",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.4212,
+        "Titik Koordinat (N)" : 0.57406999999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.43187,
+          0.55752999999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762513133173,
+        "Nama" : "Bata akbar ",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.43187,
+        "Titik Koordinat (N)" : 0.55752999999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.4318,
+          0.55767999999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762513809976,
+        "Nama" : "M aldi ritonga",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.4318,
+        "Titik Koordinat (N)" : 0.55767999999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.458305,
+          0.53888999999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762515538994,
+        "Nama" : "R. Aldi Adriansyah",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.458305,
+        "Titik Koordinat (N)" : 0.53888999999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41225,
+          0.57020999999999999
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762515715681,
+        "Nama" : "Damar Nur Hidayat",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41225,
+        "Titik Koordinat (N)" : 0.57020999999999999,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41556,
+          0.57162999999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762516544976,
+        "Nama" : "Syahdan Aqilla",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.41556,
+        "Titik Koordinat (N)" : 0.57162999999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.43181,
+          0.55752000000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762687599784,
+        "Nama" : "Olivya ",
+        "_Usia Anda saat ini:" : "\u003c20 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.43181,
+        "Titik Koordinat (N)" : 0.55752000000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42506,
+          0.56854000000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762690097218,
+        "Nama" : "Aqila Wafiah ",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : null,
+        "Titik Koordinat (E)" : 101.42506,
+        "Titik Koordinat (N)" : 0.56854000000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.24442000000001,
+          0.34131
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694107800,
+        "Nama" : "Rani",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1BXT9AXq6r0ltHkaQa3eG4aCa15gnKqKK",
+        "Titik Koordinat (E)" : 101.24442000000001,
+        "Titik Koordinat (N)" : 0.34131,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.24436,
+          0.34133000000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694207768,
+        "Nama" : "Doni Prasetyawan",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=16cn4D3bXS8i_60BMpZqqDLySar16zqQS",
+        "Titik Koordinat (E)" : 101.24436,
+        "Titik Koordinat (N)" : 0.34133000000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.24433999999999,
+          0.34329999999999999
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694310392,
+        "Nama" : "Nina adlini",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1y5pXJOR4sz1aKGLucsxxoMFtYCQVfR2n",
+        "Titik Koordinat (E)" : 101.24433999999999,
+        "Titik Koordinat (N)" : 0.34329999999999999,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46364199999999,
+          0.53576100000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694395517,
+        "Nama" : " yusuf",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1bqUiPn_Akp6OBs8-QPGPG8iV8J1zdYkX",
+        "Titik Koordinat (E)" : 101.46364199999999,
+        "Titik Koordinat (N)" : 0.53576100000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.24550000000001,
+          0.34183000000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694505247,
+        "Nama" : "Supratman",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1rb7mp0RZR2FpS7cPoBhUpkHGxOpTlIgd",
+        "Titik Koordinat (E)" : 101.24550000000001,
+        "Titik Koordinat (N)" : 0.34183000000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.24550000000001,
+          0.34183999999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1762694599740,
+        "Nama" : "Retno",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1ofSUfNlFJJEeVMq8Kv3NH-TTHa-KE6Na",
+        "Titik Koordinat (E)" : 101.24550000000001,
+        "Titik Koordinat (N)" : 0.34183999999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42153999999999,
+          0.56158600000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763243420941,
+        "Nama" : "Rizky Pratama",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=18IDRmo8wyewWkcpBs0auwtcEWDMC6T4N",
+        "Titik Koordinat (E)" : 101.42153999999999,
+        "Titik Koordinat (N)" : 0.56158600000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46364199999999,
+          0.53576100000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763243946192,
+        "Nama" : "Sari Rika",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1xzIFHbkPYGqdku2rXjhf7yLHcLn567cc",
+        "Titik Koordinat (E)" : 101.46364199999999,
+        "Titik Koordinat (N)" : 0.53576100000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.421539,
+          0.56167900000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244008731,
+        "Nama" : "Yuni Safitri",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=14JmjdTiNxpPW0NrrRp4oQmu-4MlXfHBG",
+        "Titik Koordinat (E)" : 101.421539,
+        "Titik Koordinat (N)" : 0.56167900000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.417434,
+          0.56531500000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244106279,
+        "Nama" : "mursalin ",
+        "_Usia Anda saat ini:" : "\u003c20 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1SNfvVY5lSkwVBGcadO80RBaMQz2SD-V-",
+        "Titik Koordinat (E)" : 101.417434,
+        "Titik Koordinat (N)" : 0.56531500000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42167499999999,
+          0.56160299999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244200282,
+        "Nama" : "M. Fajar",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1JL-sm5XnTiVPA3lJujoCshfuLCRpwnrF",
+        "Titik Koordinat (E)" : 101.42167499999999,
+        "Titik Koordinat (N)" : 0.56160299999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45836,
+          0.53879699999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244285231,
+        "Nama" : "Abrar Krisna ",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1DAo0CuEly4dJyk6hXP_yRq0_PQvxvMYn",
+        "Titik Koordinat (E)" : 101.45836,
+        "Titik Koordinat (N)" : 0.53879699999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.415657,
+          0.56719900000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244624115,
+        "Nama" : "Murna",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1G7r6MZfybzxxxXLEHO8pQdiOD1MxApxm",
+        "Titik Koordinat (E)" : 101.415657,
+        "Titik Koordinat (N)" : 0.56719900000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.420113,
+          0.56483700000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763244887334,
+        "Nama" : "Anwar Harahap",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1Du4e0UnilZBVLkWGyGglSlQSDigPJwDB",
+        "Titik Koordinat (E)" : 101.420113,
+        "Titik Koordinat (N)" : 0.56483700000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45588600000001,
+          0.57111800000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763245053951,
+        "Nama" : "Herman Suwardi",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1HbVxbbYPKt1X5aoC2108jmV9R2S-mGB2",
+        "Titik Koordinat (E)" : 101.45588600000001,
+        "Titik Koordinat (N)" : 0.57111800000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.422616,
+          0.53849899999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763245315557,
+        "Nama" : "Sriyanti",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=13EKNXTDVUC1G7UU_1WKrYDTqqqkuElB6",
+        "Titik Koordinat (E)" : 101.422616,
+        "Titik Koordinat (N)" : 0.53849899999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.420875,
+          0.538551
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763245492344,
+        "Nama" : "Kurniawan",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1k9YzZcAP4u7EXntnv4eM8L2o12Ad0oOZ",
+        "Titik Koordinat (E)" : 101.420875,
+        "Titik Koordinat (N)" : 0.538551,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41588,
+          0.56838
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763245703967,
+        "Nama" : "Rosmita",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1UiUJqIgJg2TAxLNouAseJhvg44MwtZ3P",
+        "Titik Koordinat (E)" : 101.41588,
+        "Titik Koordinat (N)" : 0.56838,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41735799999999,
+          0.56525000000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763245959921,
+        "Nama" : "Dedi Saputra",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1MO619rU4dxTxPCyjwjqYgkB27deJfE_U",
+        "Titik Koordinat (E)" : 101.41735799999999,
+        "Titik Koordinat (N)" : 0.56525000000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42131999999999,
+          0.56378399999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763246180190,
+        "Nama" : "Ilham Arifin",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=11qSZ1Nkrpy9ScIO-OvJOau0_7nAnouKa",
+        "Titik Koordinat (E)" : 101.42131999999999,
+        "Titik Koordinat (N)" : 0.56378399999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41715499999999,
+          0.56539240000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763246375607,
+        "Nama" : "Dewi Lestari",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1AZXmONr3AkhHegCh3j67jGgB7ktF9NnK",
+        "Titik Koordinat (E)" : 101.41715499999999,
+        "Titik Koordinat (N)" : 0.56539240000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41662599999999,
+          0.56590499999999999
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763246993290,
+        "Nama" : "Rina Mardiana",
+        "_Usia Anda saat ini:" : "\u003c20 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1mvMh1t_2ZVRwN46Z9_P45Sd27WtJZjI6",
+        "Titik Koordinat (E)" : 101.41662599999999,
+        "Titik Koordinat (N)" : 0.56590499999999999,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.415836,
+          0.56817200000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763247218429,
+        "Nama" : "Indah Permata",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=15fbgxvqNgd4v47dVjRQWqGYhHdVykdP-",
+        "Titik Koordinat (E)" : 101.415836,
+        "Titik Koordinat (N)" : 0.56817200000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46237000000001,
+          0.53391500000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763247350315,
+        "Nama" : "Aditya Rahman",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1HzkRDAwyKL3qmei51bBBMeu-RAycfO2z",
+        "Titik Koordinat (E)" : 101.46237000000001,
+        "Titik Koordinat (N)" : 0.53391500000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.40117600000001,
+          0.58113499999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763247642040,
+        "Nama" : "Asep Sunandar",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1li7fCnM92orO59Pvv0ZdxolRagYAg2PF",
+        "Titik Koordinat (E)" : 101.40117600000001,
+        "Titik Koordinat (N)" : 0.58113499999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.40117600000001,
+          0.58113499999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763247801574,
+        "Nama" : "Andi Saputra",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1KYZH1iU2OaOSQsBvc7O8KcxX1SwPZNGO",
+        "Titik Koordinat (E)" : 101.40117600000001,
+        "Titik Koordinat (N)" : 0.58113499999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45835700000001,
+          0.53879600000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763248215826,
+        "Nama" : "Dian",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1BwGIj0WyHnN0T5_GqVUlK7ay9tVGx6Na",
+        "Titik Koordinat (E)" : 101.45835700000001,
+        "Titik Koordinat (N)" : 0.53879600000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45835700000001,
+          0.53879600000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763248434555,
+        "Nama" : "Yurmailis",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=17wTVRTnBahRXLn22VV8vrfgHbtk1FY7r",
+        "Titik Koordinat (E)" : 101.45835700000001,
+        "Titik Koordinat (N)" : 0.53879600000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463702,
+          0.53578499999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763248628290,
+        "Nama" : "Lestari Indah",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1MOmD6OgdY6b7ozADPOCPeQY1ngrYst4q",
+        "Titik Koordinat (E)" : 101.463702,
+        "Titik Koordinat (N)" : 0.53578499999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463578,
+          0.53602300000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763249076181,
+        "Nama" : "Gilang Ramadhan",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1XiteiUN8KJB5mrMCPDPdpFe2nPIF7EYl",
+        "Titik Koordinat (E)" : 101.463578,
+        "Titik Koordinat (N)" : 0.53602300000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.420113,
+          0.56483700000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763249190694,
+        "Nama" : "Ayu Lestari",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1X2mWAfBsCYHgrzeLwadyQhGEcGZTtpSk",
+        "Titik Koordinat (E)" : 101.420113,
+        "Titik Koordinat (N)" : 0.56483700000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.417436,
+          0.56530999999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763251901353,
+        "Nama" : "Novita Sari",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=15TT07-JgvhbJd3VjGz46Loy4kQC9HJcO",
+        "Titik Koordinat (E)" : 101.417436,
+        "Titik Koordinat (N)" : 0.56530999999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45823900000001,
+          0.57479100000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763251996886,
+        "Nama" : "Sinta Dewi",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1Q2D4v9Yqx31QIdW7wUefxZHP4bAxUNMy",
+        "Titik Koordinat (E)" : 101.45823900000001,
+        "Titik Koordinat (N)" : 0.57479100000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.456802,
+          0.57205399999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763252498900,
+        "Nama" : "Toni Wijaya",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1_Pf__FWOXSt1bxAJYwKp_2F38Iyj1C_m",
+        "Titik Koordinat (E)" : 101.456802,
+        "Titik Koordinat (N)" : 0.57205399999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.456802,
+          0.57205399999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763252589877,
+        "Nama" : "Cindy Aulia",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1D7LzTCsYFiwFFar2RuND_oscRNtAapf9",
+        "Titik Koordinat (E)" : 101.456802,
+        "Titik Koordinat (N)" : 0.57205399999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463632,
+          0.53533299999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763252687461,
+        "Nama" : "Sandi Permana",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003c 30 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1CcO_jsgvCbqUStSSNuCNqnyTlzJqiCM6",
+        "Titik Koordinat (E)" : 101.463632,
+        "Titik Koordinat (N)" : 0.53533299999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.429817,
+          0.56639700000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763298876961,
+        "Nama" : "Budi Hartono",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1YIeXiPhPFvnmfP3kfZKpbDdCAk4yOTDY",
+        "Titik Koordinat (E)" : 101.429817,
+        "Titik Koordinat (N)" : 0.56639700000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.429008,
+          0.56616699999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763299067621,
+        "Nama" : "Siti Maryam",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1918e7HUQRi4ayUWQes3n0Qyurs0l_f_Z",
+        "Titik Koordinat (E)" : 101.429008,
+        "Titik Koordinat (N)" : 0.56616699999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42857600000001,
+          0.56604299999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763304859624,
+        "Nama" : "Edi Setiawan",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1o4zp8FpVSbucHy7x3dUi78krrESx1YFn",
+        "Titik Koordinat (E)" : 101.42857600000001,
+        "Titik Koordinat (N)" : 0.56604299999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42838,
+          0.56601599999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763304928384,
+        "Nama" : "Nur Aisyah",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1aBVqILa18K-aCF64FSFy8pF6jMEIc1vz",
+        "Titik Koordinat (E)" : 101.42838,
+        "Titik Koordinat (N)" : 0.56601599999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.425286,
+          0.56514600000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763304996793,
+        "Nama" : "Rudi Hermawan",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1s5nENcbiv6Fuj-GdQF269XChakvTTurB",
+        "Titik Koordinat (E)" : 101.425286,
+        "Titik Koordinat (N)" : 0.56514600000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.423283,
+          0.56449099999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305089023,
+        "Nama" : "Rina Hartati",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "tidak pernah",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1UkiPR_Le3CPoqDaa2B7WpfzTZywkSYVT",
+        "Titik Koordinat (E)" : 101.423283,
+        "Titik Koordinat (N)" : 0.56449099999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42153999999999,
+          0.56158600000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305124132,
+        "Nama" : "Budi Santoso",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1HjH5BuQKa--_RCkmWlATxObsM42UddZb",
+        "Titik Koordinat (E)" : 101.42153999999999,
+        "Titik Koordinat (N)" : 0.56158600000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.423379,
+          0.53836300000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305172218,
+        "Nama" : "Dewi Sartika",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1shgj5y9FyUoKyRqjaeFwQyP9CWfro3cS",
+        "Titik Koordinat (E)" : 101.423379,
+        "Titik Koordinat (N)" : 0.53836300000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.40374799999999,
+          0.57994999999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305197000,
+        "Nama" : "Siti Maryam",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1m5Hv0PInKkQvdwtnU-eTIcetxNngmFR6",
+        "Titik Koordinat (E)" : 101.40374799999999,
+        "Titik Koordinat (N)" : 0.57994999999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.420913,
+          0.53854599999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305236895,
+        "Nama" : "Anton Firmansyah",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1-IJT34KJNc-Kfv4JIZmJzC27FKdFwLwo",
+        "Titik Koordinat (E)" : 101.420913,
+        "Titik Koordinat (N)" : 0.53854599999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.458358,
+          0.57509699999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305296528,
+        "Nama" : "Andi Pratama",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1kokd5n4yRyteB_hqxy06X_UWYsn4hJfP",
+        "Titik Koordinat (E)" : 101.458358,
+        "Titik Koordinat (N)" : 0.57509699999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.461332,
+          0.53491
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305309551,
+        "Nama" : "Bambang Riyadi",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1qE1luuUvdRpr2z50RnSNR6vgO8sxmGF2",
+        "Titik Koordinat (E)" : 101.461332,
+        "Titik Koordinat (N)" : 0.53491,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46341700000001,
+          0.53492499999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305374160,
+        "Nama" : "Rina Lestari",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1mtxoxJwcQMlXXU6Q-7zjgms-ncVN8IBj",
+        "Titik Koordinat (E)" : 101.46341700000001,
+        "Titik Koordinat (N)" : 0.53492499999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463606,
+          0.53492499999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305398135,
+        "Nama" : "Candra Saputra",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=14phodtcWtRiLq8YtaLkFzkFv5AgVqr8L",
+        "Titik Koordinat (E)" : 101.463606,
+        "Titik Koordinat (N)" : 0.53492499999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46272399999999,
+          0.53491299999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305449776,
+        "Nama" : "Dedi Firmansyah",
+        "_Usia Anda saat ini:" : "\u003c20 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1GYTtwRYSBN2paIHQwnvlGOEIkacwYBLi",
+        "Titik Koordinat (E)" : 101.46272399999999,
+        "Titik Koordinat (N)" : 0.53491299999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.454324,
+          0.57060699999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305488410,
+        "Nama" : "Denny Suryana",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1_flfWHhrBCUFpNu2aeacLmZDZZQRJEzI",
+        "Titik Koordinat (E)" : 101.454324,
+        "Titik Koordinat (N)" : 0.57060699999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46158,
+          0.53489100000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305520150,
+        "Nama" : "Windy Anjani",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1wY0lku0XHnUs7vAGuB0u7pGpdmG-UuIu",
+        "Titik Koordinat (E)" : 101.46158,
+        "Titik Koordinat (N)" : 0.53489100000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41874799999999,
+          0.56530400000000003
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305558702,
+        "Nama" : "Fahrul Anwar",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1mQveYn4uiV1VJxJrlaTOr1MJmFCtwX-Q",
+        "Titik Koordinat (E)" : 101.41874799999999,
+        "Titik Koordinat (N)" : 0.56530400000000003,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.461433,
+          0.53469199999999995
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305599464,
+        "Nama" : "Agus Salim",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1RnvmRXUvWWmsckUsErM31ay2jnrOnZXB",
+        "Titik Koordinat (E)" : 101.461433,
+        "Titik Koordinat (N)" : 0.53469199999999995,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42155700000001,
+          0.56168399999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305668880,
+        "Nama" : "Nadia Apriani",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1-fe1SGYjyHxrIaBX13CFO1rv8wsdM7UW",
+        "Titik Koordinat (E)" : 101.42155700000001,
+        "Titik Koordinat (N)" : 0.56168399999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463337,
+          0.53494399999999998
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305680812,
+        "Nama" : "Nurhayati Putri",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1Mm75iICnp_IAOKGxpmGaKJUcqyq0jWtw",
+        "Titik Koordinat (E)" : 101.463337,
+        "Titik Koordinat (N)" : 0.53494399999999998,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463359,
+          0.53568800000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305767027,
+        "Nama" : "Ridwan Saputra",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1L9Lz5bTf7JYSUmO5t5ehn4O4jYHZtB_w",
+        "Titik Koordinat (E)" : 101.463359,
+        "Titik Koordinat (N)" : 0.53568800000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.426244,
+          0.56554800000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305770042,
+        "Nama" : "Gunawan Setiono",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1nlvFTVfbs9x9t1hWO-Iqxznm0242EPst",
+        "Titik Koordinat (E)" : 101.426244,
+        "Titik Koordinat (N)" : 0.56554800000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42298099999999,
+          0.53854900000000006
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305841870,
+        "Nama" : "Melati Wulandari",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1pKpLRldKkwXJcJnlSkazgyEU_McBy8IW",
+        "Titik Koordinat (E)" : 101.42298099999999,
+        "Titik Koordinat (N)" : 0.53854900000000006,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.422291,
+          0.53847400000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763305965230,
+        "Nama" : "Yudi Kurniawan",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=19HgVjLk_3w52OoEX7OIyCByZfVvnhn_W",
+        "Titik Koordinat (E)" : 101.422291,
+        "Titik Koordinat (N)" : 0.53847400000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.423376,
+          0.53851099999999996
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306057291,
+        "Nama" : "Indah Puspita",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1546OajJmwiTIpLPsCmNG7n17zWKM2fuo",
+        "Titik Koordinat (E)" : 101.423376,
+        "Titik Koordinat (N)" : 0.53851099999999996,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42877900000001,
+          0.56609500000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306160710,
+        "Nama" : "Rahmat Hidayat",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1ocKaOJZ0ULvcqOMGTzQuvj8aP6dkZdl9",
+        "Titik Koordinat (E)" : 101.42877900000001,
+        "Titik Koordinat (N)" : 0.56609500000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.421314,
+          0.53865200000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306240279,
+        "Nama" : "Laila Khairunnisa",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=19VRc2TMFEMtK0-Vh8dxTpIM5fZ6ZBal4",
+        "Titik Koordinat (E)" : 101.421314,
+        "Titik Koordinat (N)" : 0.53865200000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46109199999999,
+          0.53488000000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306309139,
+        "Nama" : "Doni Setiawan",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=165Mw35KSxxaOX-3DPiCX1IVSfMmqRJS0",
+        "Titik Koordinat (E)" : 101.46109199999999,
+        "Titik Koordinat (N)" : 0.53488000000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.461257,
+          0.53488500000000005
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306395973,
+        "Nama" : "Fitri Handayani",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=13RtOf-fJnLwZ6FfsZARpW__6vUPeJnMJ",
+        "Titik Koordinat (E)" : 101.461257,
+        "Titik Koordinat (N)" : 0.53488500000000005,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42541900000001,
+          0.56743699999999997
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306461987,
+        "Nama" : "Junaedi Prakoso",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "30-60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1s5w54_VW-ibdCFa_tpRT_sgysvNAWlAL",
+        "Titik Koordinat (E)" : 101.42541900000001,
+        "Titik Koordinat (N)" : 0.56743699999999997,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.423322,
+          0.53856300000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306498140,
+        "Nama" : "Arif Maulana",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1LmVA68a06f0f9FcI_fv7dgzVK8frNKIz",
+        "Titik Koordinat (E)" : 101.423322,
+        "Titik Koordinat (N)" : 0.53856300000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463043,
+          0.53495400000000004
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306636876,
+        "Nama" : "Yuliana Dewi",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1Jt1wekXjNTjLttjrfg8Y8BIX21Di947M",
+        "Titik Koordinat (E)" : 101.463043,
+        "Titik Koordinat (N)" : 0.53495400000000004,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42326799999999,
+          0.538578
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306777769,
+        "Nama" : "Hendra Wijaya",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1gUnSx-UINqo6Ohi3iitVuhBhrTCcS86q",
+        "Titik Koordinat (E)" : 101.42326799999999,
+        "Titik Koordinat (N)" : 0.538578,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46153700000001,
+          0.53487200000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763306858539,
+        "Nama" : "Nisa Amelia",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1WWu91Odg_pxLu5SlBAtMy0mUJlsBEnAc",
+        "Titik Koordinat (E)" : 101.46153700000001,
+        "Titik Koordinat (N)" : 0.53487200000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.461626,
+          0.59489300000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763307049317,
+        "Nama" : "Farhan Nurdiansyah",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1ctYvqy2aXoo8XkTnI6X1xTZ3TiaisXwv",
+        "Titik Koordinat (E)" : 101.461626,
+        "Titik Koordinat (N)" : 0.59489300000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.46512800000001,
+          0.53061700000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763307172371,
+        "Nama" : "Citra Maharani",
+        "_Usia Anda saat ini:" : "30-39 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "ibu rumah tangga",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sangat sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=11sWuqHMxkappLkMMKnJg6DUuEpyAW7Pm",
+        "Titik Koordinat (E)" : 101.46512800000001,
+        "Titik Koordinat (N)" : 0.53061700000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463452,
+          0.53572500000000001
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763307249974,
+        "Nama" : "Bagas Pratomo",
+        "_Usia Anda saat ini:" : "40-49 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pegawai kantoran",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=18TCiisV57K4UH8nzpeILdEvqluvReq9U",
+        "Titik Koordinat (E)" : 101.463452,
+        "Titik Koordinat (N)" : 0.53572500000000001,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.463595,
+          0.53554800000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763307325012,
+        "Nama" : "Salsa Oktaviani",
+        "_Usia Anda saat ini:" : "20-29 tahun",
+        "Jenis kelamin:" : "Perempuan",
+        "Pekerjaan" : "pelajar/mahasiswa",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=157IzwMPso1FdNEXPEBtgfkO_H0E6J8R0",
+        "Titik Koordinat (E)" : 101.463595,
+        "Titik Koordinat (N)" : 0.53554800000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45475399999999,
+          0.57059700000000002
+        ]
+      },
+      "properties" : {
+        "Timestamp" : 1763307403005,
+        "Nama" : "Reza Mahendr",
+        "_Usia Anda saat ini:" : "\u003e 50 tahun",
+        "Jenis kelamin:" : "Laki-laki",
+        "Pekerjaan" : "pekerja lapangan",
+        "tingkat aktivitas fisik harian (lapangan, berjalan, fisik berat)" : "\u003e 60 menit",
+        "konsumsi garam dan makanan cepat saji" : "sering",
+        "apakah ada riwayat hipertensi keluarga?" : "tidak ada",
+        "Foto Rumah Warga" : "https://drive.google.com/open?id=1171KrbxmikIfRr08doEsS2gjffEOOTW7",
+        "Titik Koordinat (E)" : 101.45475399999999,
+        "Titik Koordinat (N)" : 0.57059700000000002,
+        "F12" : null,
+        "x" : null,
+        "y" : null
+      }
+    }
+  ]
+}

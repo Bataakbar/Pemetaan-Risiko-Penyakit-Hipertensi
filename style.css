@@ -1,0 +1,148 @@
+@import "node_modules/ol/ol.css";
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 320px;
+  background-color: #f8f9fa;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+  z-index: 1000;
+}
+
+/* Map */
+.map-content {
+  flex-grow: 1;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Controls */
+.control-group {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.cg-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.cg-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.cg-item label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Popup */
+.ol-popup {
+  position: absolute;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  min-width: 320px;
+  max-width: 380px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#popup-content {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+#popup-content strong {
+  color: #333;
+  font-size: 14px;
+}
+
+.ol-popup-closer {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #999;
+}
+
+/* Switch */
+.switch {
+  width: 42px;
+  height: 22px;
+  position: relative;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  background: #ccc;
+  border-radius: 34px;
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  left: 3px;
+  bottom: 3px;
+  transition: 0.3s;
+}
+
+input:checked+.slider {
+  background: #4caf50;
+}
+
+input:checked+.slider:before {
+  transform: translateX(20px);
+}

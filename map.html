@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Hipertensi</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <!-- Layer Control -->
+  <div class="layer-control">
+    <h5 class="lc-title">Layer Control</h5>
+
+    <div class="lc-item">
+      <span>Polygon Kecamatan</span>
+      <label class="switch">
+        <input type="checkbox" id="polygonLayer" checked />
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <div class="lc-item">
+      <span>Titik Hipertensi</span>
+      <label class="switch">
+        <input type="checkbox" id="hipertensiLayer" checked />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </div>
+
+  <!-- Filter Panel -->
+  <div class="filter-panel">
+    <h5 class="fp-title">Filter Hipertensi</h5>
+
+    <div class="fp-item">
+      <label>
+        <input type="radio" name="hipFilter" value="all" checked />
+        Semua Data
+      </label>
+    </div>
+
+    <div class="fp-item">
+      <label>
+        <input type="radio" name="hipFilter" value="ya" />
+        Riwayat Hipertensi: Ya
+      </label>
+    </div>
+
+    <div class="fp-item">
+      <label>
+        <input type="radio" name="hipFilter" value="tidak" />
+        Riwayat Hipertensi: Tidak
+      </label>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <!-- Popup -->
+  <div id="popup" class="ol-popup">
+    <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+    <div id="popup-content"></div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+
+  <hr />
+  <h6 class="mt-2">Filter Daerah (Kecamatan)</h6>
+
+  <div class="fp-item">
+    <label>
+      <input type="radio" name="areaFilter" value="all" checked />
+      Semua Kecamatan
+    </label>
+  </div>
+
+  <div class="fp-item">
+    <label>
+      <input type="radio" name="areaFilter" value="terkena" />
+      Kecamatan Terkena Hipertensi (ada titik "Ya")
+    </label>
+  </div>
+
+  <div class="fp-item">
+    <label>
+      <input type="radio" name="areaFilter" value="tidak" />
+      Kecamatan Tidak Terkena Hipertensi (tidak ada titik "Ya")
+    </label>
+  </div>
+
+</body>
+
+</html>
